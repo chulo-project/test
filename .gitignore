@@ -1,0 +1,22 @@
+# Build directories
+bin/
+obj/
+
+# Data files
+data/
+*.bin
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*~
+
+# Compiled files
+*.o
+*.exe
+*.out
+
+# OS-specific files
+.DS_Store
+Thumbs.db
